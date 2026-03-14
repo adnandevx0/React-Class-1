@@ -1,70 +1,101 @@
-# Getting Started with Create React App
+<pre>
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+  import React from "react";
+import ReactDom from "react-dom/client"
 
-## Available Scripts
+// function Adnan(){
+//     return <h1>Adnan</h1>;
+// }
 
-In the project directory, you can run:
 
-### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+// function Adnan(){
+//     return React.createElement("h1", {}, "Adgnan");
+// }
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
 
-### `npm test`
+// function Adnan(){
+//     return (
+//         <div>
+//             <h1>Adnan</h1>
+//             <p>This is a paragraph</p>
+//         </div>
+//     );
+// }
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-### `npm run build`
+// function Adnan(){
+//     return React.createElement(
+//         "div",
+//         {},
+//         React.createElement("h1", {}, "Adnan"),
+//         React.createElement("p", {}, "This is paragraph")
+//     );
+// }
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+// function Adnan(){
+//     return <>
+//         <h1>Adnan</h1>
+//         <p>This is a paragraph</p>
+//        <ul>
+//         <li>Item 1</li>
+//         <li>Item 2</li>
+//        </ul> 
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+//         </>
+// }
 
-### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+//class name
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+//<div class="tom"></div>       it's False
+//<div className="tom"></div>       it's True 
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+//closing tag    (All True)
+ 
+// <html /> 
+// <head /> 
+//  <input type="text" name="adnan" placeholder="name" />
 
-## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-To learn React, check out the [React documentation](https://reactjs.org/).
 
-### Code Splitting
+// function Adnan(){
+//     return <React.Fragment>
+//         <h1>Adnan</h1>
+//         <p>This is a paragraph</p>
+//        <ul>
+//         <li>Item 1</li>
+//         <li>Item 2</li>
+//        </ul> 
+//        <input type="text" name="adnan" placeholder="name" />
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+//         </React.Fragment>
+// }
 
-### Analyzing the Bundle Size
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-### Making a Progressive Web App
+//Var Al wase user Camal Case ABCD dont use small letter
+// const Name = () => <h1>Adnan</h1>;
+// const Message = () => {
+//     return <p>This is a paragraph</p>
+// };
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-### Advanced Configuration
+// function Adnan(){
+//     return <div>
+//            <Name />
+//             <Message />
+//           </div>
+// }
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-### Deployment
+ 
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+const root = ReactDom.createRoot(document.getElementById("root"));
+root.render(<Adnan/>);
+  
+</pre>
